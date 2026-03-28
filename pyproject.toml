@@ -1,0 +1,9 @@
+[project]
+name = "league-ai-roster"
+version = "0.1.0"
+description = "Generate iRacing AI rosters from league race result CSVs"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+generate-roster = "generate_roster:main"
